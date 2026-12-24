@@ -103,4 +103,4 @@ ng test      # unit tests via Karma
 
 ---
 
-Built by [Mohamed Gado](https://mohamedgado.com) · 2022
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/angular-todo)) · 2022
